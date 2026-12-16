@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "edition": "Original Japanese PC game with Ultimate Edition",
+  "releaseUrl": "https://github.com/MAO-TLs/fate-hollow-ataraxia/releases/tag/v1.0.0",
+  "downloadUrl": "https://github.com/MAO-TLs/fate-hollow-ataraxia/releases/download/v1.0.0/Fate_hollow_ataraxia_MAO_English_v1.0.0.zip",
+  "filename": "Fate_hollow_ataraxia_MAO_English_v1.0.0.zip",
+  "size": 193657082,
+  "sha256": "618e3ea45f3a43f59d54abe24b502be904dfa2f5ed1faeaf9d0b456320936c94",
+  "patchSha256": "3ef88a8fd62f8c40c3304ec5b881fee0633f17b282dc6189cb8dc57960a34b8e",
+  "patchSize": 193654449,
+  "scenarios": 397,
+  "scripts": 386,
+  "passages": 45126,
+  "images": 2482,
+  "runtimeCheck": "Archive verified offline. In-game testing is pending."
+}

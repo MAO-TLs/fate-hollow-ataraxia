@@ -1,0 +1,42 @@
+Fate/hollow ataraxia  •  English patch v1.0.0
+MAO Translations
+
+You need a legally acquired copy of the original Japanese PC game with
+Fate/hollow ataraxia Ultimate Edition already installed and working.
+This patch is for that installation. It does not support REMASTERED.
+The game, the Ultimate Edition engine and voice files are separate.
+
+1. Close the game. Back up your saves. Find the folder with FateFD.exe
+   and patch_lang_english.xp3. Move the existing English archive to a
+   safe location outside the game folder.
+2. Extract the ZIP. Copy only patch_lang_english.xp3 into the game folder.
+   Keep all other archives in place, including any voice and HD patches.
+3. Start FateFD.exe. Choose English (MAO) in Language. For the original
+   PC script, choose Classic under Patch → Story text. Content settings
+   are separate. Use Calibri and a fresh save slot for your first test.
+4. Check for 1.0.0 (MAO). If old text persists, fully quit the game,
+   check the path and filename, then try starting a new game. A saved
+   page can still contain previously displayed text.
+
+To remove the translation, quit and move the MAO archive out of the
+folder. Restore your backup under its original name. Keep only one
+English language archive in the game folder.
+
+The ZIP includes SHA256SUMS.txt. To check the extracted archive, use
+Get-FileHash .\patch_lang_english.xp3 -Algorithm SHA256 in PowerShell
+or shasum -a 256 patch_lang_english.xp3 on macOS.
+
+The archive and scenario data were checked offline. In-game placement,
+voices, saves and transitions have not been tested. The original credit
+roll and some lettering in the artwork remain in Japanese.
+
+Report issues at https://github.com/MAO-TLs/fate-hollow-ataraxia/issues
+or email mao-tls@proton.me. Include your game and patch versions, the
+scene, your resolution and a screenshot. Please mark story spoilers.
+
+Project Lead      MAO
+Translator        GPT-6.3 Astra
+Special Thanks    gambs
+
+Unofficial, noncommercial fan translation. Fate/hollow ataraxia and
+the original artwork belong to TYPE-MOON and their respective owners.
