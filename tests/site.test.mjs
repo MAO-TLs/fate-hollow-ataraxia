@@ -52,7 +52,7 @@ test('Bilingual search and direct links preserve the selected scene and row',()=
 })
 
 test('Uppercase heading and homepage description',()=>{
- assert.ok(home.includes('<h1 id="title">FATE/HOLLOW<br />ATARAXIA</h1>'))
+ assert.ok(home.includes('<h1 data-long-title id="title">FATE/HOLLOW<br />ATARAXIA</h1>'))
  assert.ok(home.includes('Four days in Fuyuki, over and over again. MAO’s English translation of <em>Fate/hollow ataraxia</em> brings the original PC story, side trips and minigames to Ultimate Edition.'))
  assert.doesNotMatch(home,/breakfast table|clock strikes midnight/)
 })
