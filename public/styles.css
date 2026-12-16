@@ -6,6 +6,12 @@ body {background:var(--paper)}
 .hero {background:#140c22}
 .hero::before {display:none}
 .hero-backdrop {object-position:67% 50%}
+.hero-backdrop-soft {
+  filter: blur(14px);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000, rgba(0,0,0,.75) 6%, rgba(0,0,0,.35) 13%, rgba(0,0,0,.08) 20%, transparent 25%);
+  mask-image: linear-gradient(to bottom, #000, rgba(0,0,0,.75) 6%, rgba(0,0,0,.35) 13%, rgba(0,0,0,.08) 20%, transparent 25%);
+}
 .hero::after {background:linear-gradient(90deg,#10081fdb 0%,#170b2a85 39%,#20102e08 76%),linear-gradient(0deg,#10041c50,transparent 42%)}
 .hero-grid {grid-template-columns:1.32fr 1fr}
 .hero h1 {font-size:clamp(64px,7.15vw,116px);letter-spacing:-.065em;line-height:.9;text-shadow:0 2px 25px #10061c55}
