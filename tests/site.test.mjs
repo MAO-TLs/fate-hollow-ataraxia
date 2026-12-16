@@ -56,3 +56,9 @@ test('Uppercase heading and homepage description',()=>{
  assert.ok(home.includes('Four days in Fuyuki, over and over again. MAO’s English translation of <em>Fate/hollow ataraxia</em> brings the original PC story, side trips and minigames to Ultimate Edition.'))
  assert.doesNotMatch(home,/breakfast table|clock strikes midnight/)
 })
+
+test('FSN names, terminology and recurring lines stay aligned',()=>{
+ const lines=data('data/search.json').map(x=>x.en).join('\n')
+ assert.doesNotMatch(lines,/Kojirou Sasaki|Gáe Bolg|Caren Ortensia|Artoria|Tohsaka Rin|Emiya Shirou|\b(?:magus|mages)\b|\bhero of justice\b|Bounded Field/)
+ for(const phrase of ['Sasaki Kojirou','Caren Hortensia','Hero of Justice','Gae Bolg','I hate it when someone works hard and receives nothing in return.','The vision could not have lasted even a second.','Let me ask you. Are you my nin-nin','You are awake. Can you explain what happened?'])assert.ok(lines.includes(phrase),phrase)
+})
