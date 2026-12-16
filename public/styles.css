@@ -8,11 +8,9 @@ body {background:var(--paper)}
 .hero-backdrop {object-position:67% 50%}
 .hero::after {background:linear-gradient(90deg,#10081fdb 0%,#170b2a85 39%,#20102e08 76%),linear-gradient(0deg,#10041c50,transparent 42%)}
 .hero-grid {grid-template-columns:1.32fr 1fr}
-.hero h1 {font-size:clamp(65px,7.4vw,112px);letter-spacing:-.058em;line-height:.95;text-shadow:0 2px 25px #10061c55}
-.hero h1>span {font-size:1.34em;font-style:italic}
-.hero .slash {font-weight:400;color:#cbb1f4;padding-left:.055em}
+.hero h1 {font-size:clamp(64px,7.15vw,116px);letter-spacing:-.065em;line-height:.9;text-shadow:0 2px 25px #10061c55}
 .hero .eyebrow {color:#e2ceff}
-.hero .dek {color:#fff5ff;max-width:500px;margin-top:34px;text-wrap:pretty}
+.hero .dek {color:#fff5ff;max-width:565px;margin-top:34px;text-wrap:pretty}
 .hero .compatibility {color:#f3e7ff;line-height:1.95;max-width:560px}
 .hero .compatibility a {text-decoration:underline;text-underline-offset:3px}
 .hero .button-primary {background:#efe3ff;color:#211431}
@@ -61,7 +59,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-
 @media (max-width: 640px) {
  .support-grid {grid-template-columns:1fr}
  .hero-backdrop {object-position:78% center}
- .hero h1 {font-size:clamp(39px,12.8vw,76px)}
+ .hero h1 {font-size:clamp(33px,12vw,74px)}
  .hero-grid {padding-block:80px 56px}
  .hero .dek {margin-top:26px}
  .hero-actions {margin-top:30px}
