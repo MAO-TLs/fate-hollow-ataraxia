@@ -12,7 +12,7 @@ test('Release page, installation guide and reader identify the same edition',()=
   assert.doesNotMatch(text,/Sakura no Uta|sakura-no-uta|private UE|\/Users\//i)
  }
  let at=-1;
- for(const part of [meta.downloadUrl,meta.releaseUrl,'Release information','Read online','Installation</p>','Credits</p>','Project Lead</dt><dd>MAO','Translator</dt><dd>GPT-6.3 Astra','Special Thanks</dt><dd>gambs']){
+ for(const part of [meta.downloadUrl,meta.releaseUrl,'Release information','Read online','Installation</p>','Credits</p>','Project Lead</dt><dd>MAO','Translator</dt><dd>GPT-6.3 Astra','Special Thanks</dt><dd>The People']){
   assert.ok(home.indexOf(part)>at,part);at=home.indexOf(part)
  }
  assert.match(meta.sha256,/^[a-f0-9]{64}$/)

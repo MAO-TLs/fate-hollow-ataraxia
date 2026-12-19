@@ -20,6 +20,6 @@ Please [report issues](https://github.com/MAO-TLs/fate-hollow-ataraxia/issues) w
 | --- | --- |
 | Project Lead | MAO |
 | Translator | GPT-6.3 Astra |
-| Special Thanks | gambs |
+| Special Thanks | The People |
 
 Unofficial, noncommercial fan translation. The original work and trademarks belong to TYPE-MOON and their respective owners. The game and Ultimate Edition are required separately.
