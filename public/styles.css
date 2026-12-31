@@ -24,9 +24,9 @@ body {background:var(--paper)}
 .hero .button:hover {background:white;color:var(--navy)}
 .hero :focus-visible {outline-color:white}
 .reader-page .line-japanese rt {font-size:.6em}
-.release-strip { background: var(--ice); color: var(--ink); border-block: 1px solid var(--line); }
-.release-grid > div, .release-grid > div:last-child { border-color: var(--line); }
-.release-label { color: var(--blue); }
+.release-strip, .reader-page .reader-header { background: var(--navy); color: #fffaff; }
+.release-grid > div, .release-grid > div:last-child, .reader-page .nav { border-color: #d6adff38; }
+.release-label, .reader-page .reader-header .eyebrow { color: #d2aff8; }
 .install-section { background: #fff; }
 .install-steps li > div { min-width: 0; }
 .install-steps code, .checksum-details code { overflow-wrap: anywhere; }
@@ -39,21 +39,17 @@ details p, .report-link { line-height: 1.8; color: var(--ink-soft); }
 .report-link { margin-top: 28px; }
 .report-link a { color: var(--blue); text-decoration: underline; }
 .install-warning { border-color: var(--ice-deep); background: var(--paper); }
-footer { background: var(--ice); color: var(--ink-soft); border-top: 1px solid var(--line); }
+footer, .reader-page footer { background: var(--navy); color: #e3d5ef; }
+.footer-inner span { color: #d2aff8; }
 .reader-page { background: var(--paper); }
-.reader-page .reader-header { background: var(--ice); color: var(--ink); }
-.reader-page .nav { border-bottom-color: var(--line); }
-.reader-page .nav-links, .reader-page .nav-links a { color: var(--ink-soft); }
-.reader-page .nav-links a:hover, .reader-page .nav-links a[aria-current="page"] { color: var(--blue); }
-.reader-page .nav-links a[aria-current="page"] { text-decoration-color: var(--blue); }
-.reader-page .reader-header .eyebrow { color: var(--blue); }
-.reader-page .reader-intro > p:last-of-type { color: var(--ink-soft); }
+.reader-page .nav-links, .reader-page .nav-links a, .reader-page .reader-intro > p:last-of-type { color: #e3d5ef; }
+.reader-page .nav-links a:hover, .reader-page .nav-links a[aria-current="page"] { color: white; text-decoration-color: var(--ice-deep); }
+.reader-header :focus-visible, footer :focus-visible { outline-color: var(--ice-deep); }
 .reader-page .scope-options input:checked + span { background: var(--blue); color: #fff; }
 .reader-page .search-scope:disabled { opacity: .55; }
 .reader-page .search-scope:disabled label { cursor: not-allowed; }
 .reader-page .reader-controls { box-shadow: 0 12px 36px rgba(116,60,88,.06); }
 .reader-page .empty-state p { margin: 0; color: var(--ink-soft); font-family: var(--serif); font-size: 20px; }
-.reader-page footer { background: var(--ice); color: var(--ink-soft); }
 .skip-link { position: absolute; z-index: 20; left: 16px; top: 12px; transform: translateY(-180%); padding: 12px 18px; background: #fff; color: var(--ink); font-size: 13px; font-weight: 800; }
 .skip-link:focus { transform: translateY(0); }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
