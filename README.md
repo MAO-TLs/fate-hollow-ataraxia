@@ -8,9 +8,11 @@ MAO’s English translation is based on the original Japanese PC script. The sin
 
 The reader pairs 45,126 Japanese and English lines across 386 story and bonus scripts. It includes the alternate Caren scene and additional Hanafuda stories.
 
-## v1.0.0
+## v1.0.1
 
-The archive includes 397 scenario files, menus, minigame text and 2,482 standard and high-resolution graphics. Original credits and some lettering remain in Japanese. Archive contents were verified offline. In-game visual alignment, voice timing, save compatibility and playback have not been tested.
+The Flag List now shows “Saber’s School Date” in English. Revised hints fit the three-line panel so text clears when you switch flags.
+
+The archive includes 397 scenario files, menus, minigame text and 2,486 standard and high-resolution graphics. Original credits and some lettering remain in Japanese. Archive contents were verified offline. In-game visual alignment, voice timing, save compatibility and playback have not been tested.
 
 Please [report issues](https://github.com/MAO-TLs/fate-hollow-ataraxia/issues) with the game and patch versions, your resolution, and a screenshot or reader link.
 

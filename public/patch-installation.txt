@@ -1,4 +1,4 @@
-Fate/hollow ataraxia  •  English patch v1.0.0
+Fate/hollow ataraxia  •  English patch v1.0.1
 MAO Translations
 
 You need a legally acquired copy of the original Japanese PC game with
@@ -14,7 +14,7 @@ The game, the Ultimate Edition engine and voice files are separate.
 3. Start FateFD.exe. Choose English (MAO) in Language. For the original
    PC script, choose Classic under Patch → Story text. Content settings
    are separate. Use Calibri and a fresh save slot for your first test.
-4. Check for 1.0.0 (MAO). If old text persists, fully quit the game,
+4. Check for 1.0.1 (MAO). If old text persists, fully quit the game,
    check the path and filename, then try starting a new game. A saved
    page can still contain previously displayed text.
 
